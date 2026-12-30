@@ -1,0 +1,1793 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#abc2c2">
+<meta name="description" content="从找圆心到估时间，六个小游戏测一测你的空间与时间感知。完成六项测试后解锁闯关模式，每项 20 关，每关只有一次机会。">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>人类感知力测试</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23fff4e5' rx='9'/%3E%3Ccircle cx='20' cy='20' r='13' fill='none' stroke='%23163f39' stroke-width='2.5'/%3E%3Cpath d='M4 20h7m18 0h7M20 4v7m0 18v7' stroke='%23dc5033' stroke-width='2.5'/%3E%3Ccircle cx='20' cy='20' r='3' fill='%23dc5033'/%3E%3C/svg%3E">
+<style>
+/* Modified digit subset, Liberation Serif Bold Italic
+Copyright:
+ Digitized data copyright (c) 2010 Google Corporation with Reserved Font Arimo, Tinos and Cousine.
+ Copyright (c) 2012 Red Hat, Inc. with Reserved Font Name Liberation.
+License: SIL-OFL-1.1
+ This Font Software is licensed under the SIL Open Font License,
+ Version 1.1.
+
+ This license is copied below, and is also available with a FAQ at:
+ http://scripts.sil.org/OFL
+
+ SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+
+ PREAMBLE The goals of the Open Font License (OFL) are to stimulate
+ worldwide development of collaborative font projects, to support the font
+ creation efforts of academic and linguistic communities, and to provide
+ a free and open framework in which fonts may be shared and improved in
+ partnership with others.
+
+ The OFL allows the licensed fonts to be used, studied, modified and
+ redistributed freely as long as they are not sold by themselves.
+ The fonts, including any derivative works, can be bundled, embedded,
+ redistributed and/or sold with any software provided that any reserved
+ names are not used by derivative works.  The fonts and derivatives,
+ however, cannot be released under any other type of license.  The
+ requirement for fonts to remain under this license does not apply to
+ any document created using the fonts or their derivatives.
+
+ .
+
+ DEFINITIONS
+ "Font Software" refers to the set of files released by the Copyright
+ Holder(s) under this license and clearly marked as such.
+ This may include source files, build scripts and documentation.
+
+ "Reserved Font Name" refers to any names specified as such after the
+ copyright statement(s).
+
+ "Original Version" refers to the collection of Font Software components
+ as distributed by the Copyright Holder(s).
+
+ "Modified Version" refers to any derivative made by adding to, deleting,
+ or substituting ? in part or in whole ?
+ any of the components of the Original Version, by changing formats or
+ by porting the Font Software to a new environment.
+
+ "Author" refers to any designer, engineer, programmer, technical writer
+ or other person who contributed to the Font Software.
+
+ .
+ PERMISSION & CONDITIONS
+
+ Permission is hereby granted, free of charge, to any person obtaining a
+ copy of the Font Software, to use, study, copy, merge, embed, modify,
+ redistribute, and sell modified and unmodified copies of the Font
+ Software, subject to the following conditions:
+
+ 1) Neither the Font Software nor any of its individual components,in
+    Original or Modified Versions, may be sold by itself.
+
+ 2) Original or Modified Versions of the Font Software may be bundled,
+    redistributed and/or sold with any software, provided that each copy
+    contains the above copyright notice and this license. These can be
+    included either as stand-alone text files, human-readable headers or
+    in the appropriate machine-readable metadata fields within text or
+    binary files as long as those fields can be easily viewed by the user.
+
+ 3) No Modified Version of the Font Software may use the Reserved Font
+    Name(s) unless explicit written permission is granted by the
+    corresponding Copyright Holder. This restriction only applies to the
+    primary font name as presented to the users.
+
+ 4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+    Software shall not be used to promote, endorse or advertise any
+    Modified Version, except to acknowledge the contribution(s) of the
+    Copyright Holder(s) and the Author(s) or with their explicit written
+    permission.
+
+ 5) The Font Software, modified or unmodified, in part or in whole, must
+    be distributed entirely under this license, and must not be distributed
+    under any other license. The requirement for fonts to remain under
+    this license does not apply to any document created using the Font
+    Software.
+
+ .
+
+ TERMINATION
+ This license becomes null and void if any of the above conditions are not met.
+
+ .
+
+ DISCLAIMER
+ THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+ OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT.  IN NO EVENT SHALL THE
+ COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER
+ DEALINGS IN THE FONT SOFTWARE.
+
+
+*/
+@font-face{font-family:Compass;src:url(data:font/woff2;base64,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) format("woff2");font-weight:700;font-style:italic;font-display:swap}
+
+:root {
+  color-scheme: light;
+  --ink: #183e39;
+  --green: #087462;
+  --pine: #25574b;
+  --red: #c34224;
+  --coral: #e65b39;
+  --border: #e6bfab;
+  --paper: #fffcf7;
+  --tint: #fff3e6;
+  --muted: #6d6a5f;
+  --fine: #e3d9ca;
+  --number: Compass, Georgia, "Times New Roman", serif;
+  --screen: 100vh;
+  --top: max(18px,env(safe-area-inset-top,0px));
+  --bottom: max(18px,env(safe-area-inset-bottom,0px));
+  --left: max(15px,env(safe-area-inset-left,0px));
+  --right: max(15px,env(safe-area-inset-right,0px));
+  --h: calc(var(--screen) - var(--top) - var(--bottom));
+  --w: calc(100vw - var(--left) - var(--right));
+  --panel: min(486px, var(--w), max(300px, calc(var(--h) * .616)));
+  --u: calc(var(--panel) / 470);
+  --r: calc(16 * var(--u));
+}
+@supports (height:100dvh) { :root { --screen: 100dvh } }
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body {
+  margin: 0;
+  background: #e7efed;
+  font: 16px/1.4 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;
+  color: var(--ink);
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  overscroll-behavior: none;
+}
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+}
+button:disabled { cursor: default }
+button:focus-visible, [tabindex="0"]:focus-visible { outline: 3px solid #216d66; outline-offset: 3px }
+button:enabled:active { transform: translateY(1px) }
+svg { display: block; overflow: visible; pointer-events: none; stroke-linecap: round; stroke-linejoin: round }
+svg:not(:root) { fill: none }
+.a11y { position: absolute; margin: 0; top: 0; left: 0; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+.numeral { font: italic 700 calc(22 * var(--u))/1 var(--number); font-variant-numeric: lining-nums }
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 50% 62%, #f6f8f3aa 0%, transparent 70%),
+    linear-gradient(171deg,#849fa3 0%,#b4c9c9 17%,#e1eae8 39%,#e9efec 74%,#cfdfde 100%);
+}
+.backdrop svg { position: absolute }
+.dial { width: clamp(300px,43vw,760px); top: -9%; right: -9%; opacity: .8 }
+.upper { width: clamp(415px,52vw,950px); left: -4%; top: 8%; opacity: .76 }
+.lower { width: clamp(450px,58vw,970px); right: -5%; bottom: -6%; opacity: .63 }
+.circles { left: -10%; bottom: -11%; width: clamp(320px,50vw,840px); opacity: .7 }
+main {
+  display: grid;
+  place-items: center;
+  min-height: var(--screen);
+  padding: var(--top) var(--right) var(--bottom) var(--left);
+}
+.game { width: var(--panel) }
+h1 {
+  margin: 0 0 calc(29 * var(--u)) calc(10 * var(--u));
+  color: #14242c;
+  font-size: calc(34 * var(--u));
+  line-height: 1.25;
+  letter-spacing: .015em;
+  font-weight: 600;
+}
+.panel {
+  display: grid;
+  position: relative;
+  width: var(--panel);
+  height: calc(678 * var(--u));
+  padding-inline: calc(24 * var(--u));
+  grid-template-areas: "heading" "meter" "." "body" "." "primary" "." "foot";
+  grid-template-rows: 87fr 4fr 13fr 412fr 16fr 70fr 8fr 68fr;
+  grid-template-columns: minmax(0,1fr);
+  border-radius: calc(20 * var(--u));
+  background: var(--paper);
+  box-shadow: 0 8px 36px #274b4610;
+}
+.heading {
+  grid-area: heading;
+  display: flex;
+  align-items: center;
+  padding-top: calc(10 * var(--u));
+  gap: calc(16 * var(--u));
+}
+#counter {
+  display: inline-flex;
+  align-items: baseline;
+  gap: calc(9 * var(--u));
+  color: var(--red);
+  font-size: calc(39 * var(--u));
+  white-space: nowrap;
+}
+.heading::before {
+  content: "";
+  order: 1;
+  width: max(1px,calc(1.6 * var(--u)));
+  height: calc(29 * var(--u));
+  background: #ded4c7;
+}
+h2 {
+  margin: 0;
+  order: 2;
+  font-weight: 700;
+  font-size: calc(34 * var(--u));
+  line-height: 1.22;
+  letter-spacing: .023em;
+  white-space: nowrap;
+}
+.text-button {
+  min-height: 38px;
+  font-size: max(14px,calc(21 * var(--u)));
+  font-weight: 650;
+  color: var(--pine);
+  gap: calc(8 * var(--u));
+}
+#navigate { order: 3; margin-left: auto }
+.meter { grid-area: meter; display: grid; grid-template-columns: repeat(6,1fr); gap: calc(5 * var(--u)) }
+.meter i { background: #e7ded0; border-radius: 4px }
+.meter i.filled { background: var(--green) }
+.meter i.active { background: var(--coral) }
+#menu,#stage,#report {
+  grid-area: body;
+  margin-inline: calc(4 * var(--u));
+  min-height: 0;
+  min-width: 0;
+}
+#menu {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  grid-template-rows: repeat(3,minmax(0,1fr));
+  gap: calc(9 * var(--u));
+}
+.card, #stage, #report {
+  background: var(--tint);
+  border: max(1px,calc(1.35 * var(--u))) solid var(--border);
+  border-radius: var(--r);
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  justify-content: center;
+  gap: calc(3 * var(--u));
+  font-size: calc(22 * var(--u));
+  font-weight: 700;
+  line-height: 1.35;
+}
+.card .index,.card .points { position: absolute; top: 5.8%; line-height: 1.14 }
+.card .index { left: 6%; color: var(--red) }
+.card .points { right: 6%; color: var(--green) }
+.card .points:empty::after {
+  display: inline-block;
+  content: "";
+  width: calc(14 * var(--u));
+  border-bottom: 1.5px solid #aeac99;
+  vertical-align: middle;
+}
+.card .icon {
+  flex: 0 0 auto;
+  width: calc(100 * var(--u));
+  height: calc(80 * var(--u));
+  stroke-width: 2.9;
+  stroke: var(--ink);
+}
+.card .label { display: block }
+.primary {
+  grid-area: primary;
+  margin-inline: calc(4 * var(--u));
+  min-height: 0;
+  border-radius: 999px;
+  background: var(--red);
+  color: #fff;
+  font-size: calc(23 * var(--u));
+  letter-spacing: .045em;
+  font-weight: 650;
+  gap: calc(12 * var(--u));
+}
+.primary:disabled { background: #e9dfd1; color: #74695b }
+.chevron { width: .72em; height: .86em; stroke: currentColor; stroke-width: 2.15 }
+.foot {
+  grid-area: foot;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--fine);
+  padding-bottom: calc(10 * var(--u));
+  gap: calc(4 * var(--u));
+}
+#note {
+  font-size: max(13px,calc(19 * var(--u)));
+  color: var(--muted);
+  white-space: nowrap;
+}
+.small-icon { width: 1.02em; height: 1.02em; stroke: currentColor; stroke-width: 1.8 }
+@media (hover:hover) {
+  .card:hover { border-color: #ca8465; background: #ffedda }
+  .text-button:hover { color: var(--red) }
+  .primary:enabled:hover { background: #b7381d }
+}
+.card:active { background: #ffe7d1 }
+#stage {
+  display: grid;
+  grid-template-rows: 12% 1fr;
+  padding: calc(2 * var(--u));
+  touch-action: none;
+}
+#prompt, #feedback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 550;
+  font-size: max(14px,calc(19 * var(--u)));
+  padding-top: calc(8 * var(--u));
+  letter-spacing: .015em;
+}
+#feedback { padding-inline: calc(12 * var(--u)); gap: calc(10 * var(--u)); white-space: nowrap }
+#mark { font-size: calc(31 * var(--u)); color: var(--red) }
+#feedback .unit { color: var(--red); margin-left: max(-3px,calc(-6 * var(--u))); font-size: calc(17 * var(--u)) }
+#deviation { font-size: max(13px, calc(17 * var(--u))); color: #665f53 }
+.legend { display: flex; align-items: center; gap: calc(7 * var(--u)); margin-left: auto; font-size: max(12px,calc(16 * var(--u))) }
+.legend::before { content: ""; width: .61em; height: .61em; border: 2px solid var(--coral); border-radius: 50% }
+.legend.correct { margin-left: 0 }
+.legend.correct::before { border-color: var(--green); background: var(--green) }
+#surface {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  min-height: 0;
+  touch-action: none;
+  border-radius: calc(12 * var(--u));
+}
+#surface:focus-visible { outline-offset: -3px }
+#surface[data-mode="pick"] { cursor: crosshair }
+#surface[data-mode="vertical"] { cursor: ns-resize }
+#surface[data-mode="balance"] { cursor: ew-resize }
+#surface[data-mode="timer"] { cursor: pointer }
+#drawing {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  stroke: var(--ink);
+  stroke-width: 3.4;
+}
+#drawing text { font-family: inherit; stroke: none; fill: var(--ink); text-anchor: middle }
+#drawing .seconds { font: italic 700 64px var(--number); fill: var(--red) }
+#drawing .watch-text { font-size: 19px; font-weight: 600 }
+#drawing .comparison { font-size: 20px; font-weight: 600 }
+#drawing .reference { stroke: var(--green); stroke-width: 2.3; stroke-dasharray: 6 6 }
+#drawing .indicator { stroke: var(--coral); stroke-width: 2.6 }
+#report {
+  position: relative;
+  display: grid;
+  grid-template-rows: 22% 78%;
+  padding-inline: calc(5 * var(--u));
+}
+.summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-inline: calc(14 * var(--u));
+  border-bottom: 1px solid #ead7c3;
+  font-size: max(14px,calc(20 * var(--u)));
+  font-weight: 600;
+}
+.total { display: inline-flex; gap: calc(6 * var(--u)); align-items: baseline }
+.total big { font-size: calc(52 * var(--u)); color: var(--red) }
+.total small { font: italic 700 calc(24 * var(--u))/1 var(--number); color: var(--muted) }
+#average { color: var(--pine); white-space: nowrap; font-size: max(13px,calc(18 * var(--u))) }
+.chart { position: relative; width: 100%; height: 100%; min-height: 0 }
+#radar { width: 100%; height: 100%; overflow: visible; position: absolute; inset: 0 }
+.axis {
+  position: absolute;
+  width: 27%;
+  min-height: 20%;
+  display: flex;
+  flex-direction: column;
+  font-size: max(12px, calc(17 * var(--u)));
+  line-height: 1.3;
+  gap: calc(2 * var(--u));
+  font-weight: 600;
+  border-radius: 8px;
+  transform: translate(-50%,-50%);
+}
+.axis:enabled:active { transform: translate(-50%,-50%) scale(.97) }
+.axis .numeral { color: var(--green); font-size: calc(23 * var(--u)) }
+.axis .pending { font-size: .87em; color: var(--muted); font-weight: 400 }
+.axis:hover { color: var(--red) }
+dialog {
+  max-width: min(88vw,350px);
+  margin: auto;
+  padding: 24px;
+  border: 1px solid var(--fine);
+  border-radius: 18px;
+  color: var(--ink);
+  background: var(--paper);
+  box-shadow: 0 12px 55px #10362e24;
+}
+dialog::backdrop { background: #153c3b63 }
+dialog h3 { margin: 0; font-size: 1.25rem }
+dialog p { margin: 10px 0 20px; font-size: 1rem; line-height: 1.6 }
+dialog .choices { display: flex; gap: 12px }
+dialog button { border: 1px solid var(--border); border-radius: 24px; flex: 1; min-height: 44px }
+dialog button[value="reset"] { border-color: var(--red); background: var(--red); color: #fff }
+:root.focus {
+  --top: max(8px, env(safe-area-inset-top,0px));
+  --bottom: max(8px, env(safe-area-inset-bottom,0px));
+  --left: max(7px, env(safe-area-inset-left,0px));
+  --right: max(7px, env(safe-area-inset-right,0px));
+  --panel: min(670px, var(--w), max(298px, calc(var(--h) * .69)));
+  background: var(--paper);
+}
+.focus body { background: var(--paper) }
+.focus .backdrop,.focus h1 { display: none }
+.focus .panel { box-shadow: none }
+@media (max-width: 350px), (max-height: 545px) {
+  :root { --left: max(10px,env(safe-area-inset-left,0px)); --right: max(10px,env(safe-area-inset-right,0px)); --top: max(10px,env(safe-area-inset-top,0px)); --bottom: max(10px,env(safe-area-inset-bottom,0px)) }
+  .text-button { min-height: 34px }
+}
+@media (max-width: 345px) {
+  .heading { gap: calc(12 * var(--u)) }
+  #feedback { gap: calc(8 * var(--u)); padding-inline: calc(6 * var(--u)) }
+  #deviation { font-size: 12px }
+  .legend { gap: 3px }
+  #prompt { font-size: 13px }
+}
+@media (max-height: 510px) and (max-width: 509px) {
+  :root, :root.focus { --panel: min(var(--w),max(239px,calc(var(--h) * .68))) }
+  h1 { display: none }
+}
+/* A square play area stays intact even when the phone turns sideways. */
+@media (orientation:landscape) and (min-width: 420px) and (max-height: 555px) {
+  :root, :root.focus {
+    --side: min(445px,calc(var(--h) * .927),calc(var(--w) * .556));
+    --u: calc(var(--side) / 414);
+    --panel: calc(var(--side) * 1.78);
+    --bar: calc(16 * var(--u));
+  }
+  h1 { display: none }
+  .panel {
+    grid-template-areas: "body heading" "body meter" "body ." "body primary" "body ." "body foot";
+    grid-template-rows: 32fr 1.3fr 22fr 17fr 6fr 21.7fr;
+    grid-template-columns: var(--side) 1fr;
+    gap: 0 calc(25 * var(--u));
+    height: calc(var(--side) + var(--bar) * 2);
+    padding: var(--bar) calc(22 * var(--u)) var(--bar) var(--bar);
+  }
+  #menu, #stage, #report { margin-inline: 0 }
+  .heading { display: grid; grid-template-columns: 1fr auto; grid-template-rows: 1fr 1.25fr; gap: 0; padding: 0 }
+  .heading::before { content: none }
+  h2 { grid-row: 2; grid-column: 1 / 3; text-align: left; font-size: calc(34 * var(--u)) }
+  #counter { font-size: calc(32 * var(--u)) }
+  .text-button { min-height: 0 }
+  .primary { margin-inline: 0 }
+  .foot { padding: 0; flex-direction: column; justify-content: center; border-top: 0; gap: 0 }
+  #note { font-size: max(12px,calc(17 * var(--u))) }
+  .foot > * { min-height: 46%; display: inline-flex; align-items: center }
+  #feedback { padding-inline: calc(8 * var(--u)) }
+}
+@media (orientation:landscape) and (min-width:420px) and (max-width:540px) and (max-height:480px) {
+  :root, :root.focus { --left: max(7px,env(safe-area-inset-left,0px)); --right: max(7px,env(safe-area-inset-right,0px)) }
+  .card { font-size: max(12px,calc(22 * var(--u))) }
+  .axis { font-size: 11px }
+  #feedback { gap: 4px; padding-inline: 2px }
+  .legend { gap: 3px; font-size: 11px }
+  #prompt, #deviation { font-size: 12px }
+  .summary { margin-inline: 4px }
+  #average { font-size: 12px }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .panel.enter #stage,.panel.enter #report,.panel.enter #menu { animation: in .16s ease-out }
+  @keyframes in { from { opacity: .46; transform: translateY(2px) } to { opacity: 1; transform: none } }
+  #drawing .reveal { animation: reveal .29s ease-out }
+  @keyframes reveal { from { opacity: .08 } to { opacity: 1 } }
+}
+/* Challenge hall and the twenty-stage route */
+#hall, #route {
+  grid-area: body;
+  margin-inline: calc(4 * var(--u));
+  display: grid;
+  min-height: 0;
+  min-width: 0;
+}
+.panel[data-part="trial"] .heading { gap: calc(11 * var(--u)) }
+.panel[data-part="trial"] h2 { font-size: calc(31 * var(--u)) }
+.panel[data-part="trial"] #counter { gap: calc(5 * var(--u)); font-size: calc(34 * var(--u)) }
+.panel[data-part="trial"] .meter { gap: calc(4 * var(--u)) }
+.panel[data-part="trial"] #note { font-weight: 550; color: var(--pine) }
+.panel[data-part="trial"] #note[data-tone="bad"] { color: #b63820 }
+.panel[data-part="trial"] #note[data-tone="ok"] { color: var(--green) }
+.panel[data-screen="hall"] #counter { font-size: calc(30 * var(--u)) }
+#hall { grid-template-rows: repeat(6,minmax(0,1fr)); gap: calc(7 * var(--u)) }
+.course {
+  display: grid;
+  grid-template-columns: 16% 1fr auto;
+  gap: calc(10 * var(--u));
+  padding-inline: calc(9 * var(--u)) calc(21 * var(--u));
+  border: max(1px,calc(1.25 * var(--u))) solid var(--border);
+  border-radius: calc(13 * var(--u));
+  background: var(--tint);
+  text-align: left;
+  min-width: 0;
+  min-height: 0;
+}
+.course .icon { width: 92%; height: auto; stroke: var(--ink); stroke-width: 3.6; justify-self: center }
+.course-name { display: flex; flex-direction: column; gap: calc(6 * var(--u)); font-size: max(14px,calc(20 * var(--u))); font-weight: 700; line-height: 1.2 }
+.course-track { height: calc(4 * var(--u)); border-radius: 99px; background: #eadbcb; width: 92%; overflow: hidden }
+.course-track i { display: block; background: var(--green); height: 100%; border-radius: inherit }
+.course-info { text-align: right; color: var(--green); line-height: 1.22; font-weight: 650; font-size: max(14px,calc(17 * var(--u))) }
+.course-info small { display: block; font-size: max(12px,calc(14.5 * var(--u))); font-weight: 450; color: var(--muted) }
+.course-info[data-out="true"] { color: var(--red) }
+#rules {
+  grid-area: primary;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  line-height: 1.5;
+  font-size: max(12px,calc(17 * var(--u)));
+  color: var(--muted);
+}
+#rules strong { white-space: nowrap; color: var(--ink); font-weight: 650; font-size: max(13px,calc(20 * var(--u))) }
+#rules[data-won="yes"] strong { color: var(--green) }
+#rules b { font-size: 1.2em; color: var(--red) }
+#route { grid-template-rows: auto 1fr; gap: calc(11 * var(--u)) }
+.route-info { display: flex; align-items: center; justify-content: space-between; min-height: calc(33 * var(--u)); padding-inline: calc(3 * var(--u)) }
+#routeStatus { font-weight: 650; color: var(--green); font-size: max(13px,calc(19.5 * var(--u))) }
+#routeStatus[data-out="true"] { color: var(--red) }
+#routeBest { font-size: max(12px,calc(17 * var(--u))); color: var(--muted) }
+#levels {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  grid-template-rows: repeat(5,minmax(0,1fr));
+  gap: calc(8 * var(--u));
+}
+.level {
+  flex-direction: column;
+  border: 1px solid #e4dcd0;
+  border-radius: calc(13 * var(--u));
+  background: #f5f1e9;
+  gap: calc(2 * var(--u));
+  color: #78766e;
+  line-height: 1.12;
+  min-width: 0;
+  min-height: 0;
+}
+.level .numeral { font-size: calc(27 * var(--u)) }
+.level small { font-size: max(12px,calc(15 * var(--u))); font-weight: 550 }
+.level svg { position: absolute; top: 13%; right: 9%; width: calc(13.5 * var(--u)); height: calc(13.5 * var(--u)); stroke: currentColor; stroke-width: 2.1 }
+.level:disabled svg { color: #a9a497 }
+.level[data-state="next"] { background: var(--red); border-color: var(--red); color: white }
+.level[data-state="passed"] { background: #e4f1e8; border-color: #a9cec1; color: #106655 }
+.level[data-state="failed"] { background: #ffe8db; border-color: #e7a889; color: #b73a1f }
+#reset { color: var(--muted); font-weight: 500; font-size: max(13px,calc(19 * var(--u))) }
+#navigate:disabled { color: var(--muted) }
+@media (hover:hover) {
+  .course:hover { border-color: #ca8465; background: #ffedda }
+  .level:enabled:hover { filter: brightness(.95); border-color: currentColor }
+  #reset:hover { color: var(--red) }
+}
+@media (orientation:landscape) and (min-width: 420px) and (max-height: 555px) {
+  #hall, #route { margin-inline: 0 }
+  .panel[data-part="trial"] .heading { gap: 0 }
+  #rules { text-align: center; font-size: max(11px,calc(15.5 * var(--u))) }
+  #rules strong { font-size: max(10px,calc(18 * var(--u))) }
+}
+@media (max-width:540px) and (orientation:landscape) and (max-height:480px), (max-height:340px) and (orientation:landscape) {
+  .course-info { font-size: 12px; line-height: 1.15 }
+  .course-name { font-size: 13px }
+  #rules strong { white-space: normal }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .panel.enter #route,.panel.enter #hall { animation: in .16s ease-out }
+}
+/* The same cup marks the challenge entrance before and after unlocking. */
+.cup-icon { width: 1.48em; height: 1.48em; flex: none }
+#navigate .cup-icon,#navigate .padlock,#primary .cup-icon { display: none }
+.panel[data-screen="menu"] .heading { gap: calc(12 * var(--u)) }
+.panel[data-screen="menu"] #counter { gap: calc(6 * var(--u)) }
+.panel[data-screen="menu"] #navigate {
+  min-height: max(38px,calc(51 * var(--u)));
+  min-width: calc(137 * var(--u));
+  padding: 0 calc(13 * var(--u));
+  gap: calc(7 * var(--u));
+  color: #fff;
+  background: #075c4f;
+  border: 1px solid #154c42;
+  border-radius: 999px;
+  font-size: max(14px,calc(21 * var(--u)));
+  font-weight: 700;
+  box-shadow: inset 0 1px 0 #ffffff48,0 calc(3 * var(--u)) 0 #103a33;
+}
+.panel[data-screen="menu"] #navigate[data-locked="true"] {
+  color: #703211;
+  background: #ffebbc;
+  border-color: #d89841;
+  box-shadow: inset 0 1px 0 #fff8e4,0 calc(3 * var(--u)) 0 #ddad67;
+}
+.panel[data-screen="menu"] #navigate .cup-icon,
+.panel[data-screen="menu"] #navigate[data-locked="true"] .padlock,
+#primary[data-challenge="true"] .cup-icon { display: block }
+.padlock { stroke: currentColor; width: .92em; height: .92em; stroke-width: 2.2 }
+#primary[data-challenge="true"] { gap: calc(10 * var(--u)); font-size: calc(25 * var(--u)) }
+#primary[data-challenge="true"] .cup-icon { width: 1.45em; height: 1.45em }
+#gateDialog { width: min(88vw,352px); padding: 24px; text-align: center; overflow-y: auto; max-height: 94dvh }
+#gateDialog .cup-icon { display: inline-block; width: 54px; height: 54px; vertical-align: middle; margin-bottom: 6px }
+#gateDialog .meter { display: grid; height: 6px; margin-top: 16px }
+#gateDialog p { margin: 8px 0 16px }
+#gateDialog .prereqs { font-size: 14px; color: var(--muted); line-height: 1.6 }
+#gateDialog button[value="test"] { background: var(--red); border-color: var(--red); color: white; font-weight: 650 }
+#menuReport .small-icon { stroke-width: 2 }
+@media (hover:hover) {
+  .panel[data-screen="menu"] #navigate:hover { filter: brightness(1.06) }
+  .panel[data-screen="menu"] #navigate[data-locked="true"]:hover { background: #ffe0a0 }
+}
+@media (max-width:350px) {
+  .panel[data-screen="menu"] .heading { gap: calc(9 * var(--u)) }
+  .panel[data-screen="menu"] #navigate { padding-inline: calc(10 * var(--u)); gap: calc(5 * var(--u)); font-size: max(13px,calc(21 * var(--u))) }
+}
+@media (orientation:landscape) and (min-width:420px) and (max-height:555px) {
+  .panel[data-screen="menu"] .heading { gap: 0 }
+  .panel[data-screen="menu"] #navigate { min-height: max(30px,calc(47 * var(--u))); padding-inline: calc(11 * var(--u)); font-size: max(12px,calc(20 * var(--u))) }
+}
+@media (max-height:390px) {
+  #gateDialog { padding: 14px 20px }
+  #gateDialog h3 { display: inline-block; vertical-align: middle }
+  #gateDialog .cup-icon { width: 32px; height: 32px; margin: 0 8px 0 0 }
+  #gateDialog p { margin: 6px 0 10px }
+  #gateDialog .meter { margin-top: 9px }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2=".6">
+      <stop stop-color="#fff5b0"/><stop offset=".47" stop-color="#ffdc66"/><stop offset="1" stop-color="#ffad33"/>
+    </linearGradient>
+    <symbol id="cup" viewBox="0 0 40 40">
+      <g stroke="#773817" stroke-width="1.7" stroke-linejoin="round">
+        <path d="M12 8H2c0 10 5 15 13 15M28 8h10c0 10-5 15-13 15" fill="none" stroke-width="4.9"/>
+        <path d="M12 8H2c0 10 5 15 13 15M28 8h10c0 10-5 15-13 15" fill="none" stroke="#ffd46a" stroke-width="2.4"/>
+        <path d="M17 23v4c0 2-1 4-4 5h14c-3-1-4-3-4-5v-4Z" fill="#ffb939"/>
+        <path d="M8 5h24c-.5 12-3 21-12 21S8.5 17 8 5Z" fill="url(#gold)"/>
+        <rect x="6.5" y="2" width="27" height="4" rx="2" fill="#ffe98b"/>
+        <path d="M13 31.5h14l2 5H11Z" fill="#ffdc66"/>
+        <path d="M10 37h20" stroke-width="2.7"/>
+      </g>
+      <path d="m20 8 2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5-3.6-3.5 5-.7Z" fill="#ae401e"/>
+    </symbol>
+  </defs>
+</svg>
+<div class="backdrop" aria-hidden="true">
+  <svg class="dial" viewBox="0 0 600 540" stroke="#fbffff" stroke-width="1.4">
+    <g transform="translate(370 122)" opacity=".67">
+      <circle r="249"/><circle r="208"/><circle r="147" opacity=".62"/>
+      <circle r="237" stroke-dasharray="1 12" stroke-width="4"/>
+      <g id="ticks"></g>
+      <path d="M-274 0H290M0-271V268" stroke-dasharray="3 8" opacity=".48"/>
+      <path d="M-210 92-131 159 0 0 144 94" opacity=".5"/>
+      <circle cx="-131" cy="159" r="6" fill="#f47a50" stroke="none"/>
+      <circle cx="-210" cy="92" r="4" fill="#fff"/>
+    </g>
+  </svg>
+  <svg class="upper" viewBox="0 0 780 580" stroke="#fff" stroke-width="1.7">
+    <g opacity=".73">
+      <circle cx="37" cy="368" r="210"/><circle cx="37" cy="368" r="260" opacity=".48"/>
+      <circle cx="37" cy="368" r="246" stroke-dasharray="1 18" stroke-width="9" opacity=".62"/>
+      <path d="M-10 190 161 58 290 157 440 100"/>
+      <path d="M290 157 464 233 727 152M161 58 37 368 290 157" stroke-dasharray="7 10"/>
+      <path d="M68 156 118 211M78 148 134 214"/>
+      <g fill="#fff"><circle cx="290" cy="157" r="5"/><circle cx="440" cy="100" r="5"/><circle cx="464" cy="233" r="5"/></g>
+      <circle cx="161" cy="58" r="7" fill="#f58b68" stroke="none"/>
+    </g>
+  </svg>
+  <svg class="lower" viewBox="0 0 860 600" stroke="#577e79" stroke-width="1.5">
+    <g opacity=".3">
+      <path d="M142 508 274 412 424 460 527 343 643 390 797 257 903 278M274 412 230 275 373 211 527 343 545 190 697 86 797 257"/>
+      <path d="m230 275 194 185 121-270 98 200 54-304 160-46M274 412 527 343M373 211 545 190 797 257" stroke-dasharray="4 8"/>
+      <g fill="#5b837f">
+        <circle cx="274" cy="412" r="5"/><circle cx="424" cy="460" r="4"/><circle cx="230" cy="275" r="5"/><circle cx="643" cy="390" r="4"/>
+        <circle cx="545" cy="190" r="5"/><circle cx="697" cy="86" r="5"/><circle cx="797" cy="257" r="5"/>
+      </g>
+    </g>
+    <g stroke="none" fill="#ec8765" opacity=".8"><circle cx="527" cy="343" r="6"/><circle cx="373" cy="211" r="6"/></g>
+    <g transform="translate(650 236)" stroke="#fff" opacity=".73">
+      <path d="M0-69 60-35 60 35 0 69-60 35-60-35Z"/>
+      <path d="M0-43 37-21 37 21 0 43-37 21-37-21Z"/>
+      <circle r="4" fill="#fff"/>
+    </g>
+  </svg>
+  <svg class="circles" viewBox="0 0 620 510" stroke="#fff" stroke-width="1.5">
+    <circle cx="91" cy="256" r="189"/><circle cx="91" cy="256" r="233" opacity=".5"/>
+    <path d="M-8 406 182 100 363 354 508 292" stroke-dasharray="6 9"/>
+    <path d="M91 256 182 100 270 315 91 256Z"/>
+    <circle cx="182" cy="100" r="5" fill="#fff"/><circle cx="270" cy="315" r="5" fill="#fff"/>
+  </svg>
+</div>
+<main>
+  <div class="game">
+    <h1>人类感知力测试</h1>
+    <section class="panel" id="panel" aria-labelledby="title">
+      <header class="heading">
+        <span id="counter" class="numeral"><span id="number">0</span><span>/</span><span id="limit">6</span></span>
+        <h2 id="title" tabindex="-1">选择关卡</h2>
+        <button class="text-button" id="navigate">
+          <svg class="cup-icon" viewBox="0 0 40 40" aria-hidden="true"><use href="#cup"/></svg><span id="navLabel">闯关</span><svg class="padlock" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v2"/></svg>
+        </button>
+      </header>
+      <div id="meter" class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div id="menu" role="group" aria-label="六个关卡">
+        <button class="card">
+          <span class="index numeral">01</span><span class="points numeral"></span>
+          <svg class="icon" viewBox="0 0 100 80" aria-hidden="true">
+            <circle cx="50" cy="40" r="28" fill="#fbe7d7"/>
+            <path stroke="var(--coral)" d="M50 4V18M50 62V76M14 40H28M72 40H86"/>
+            <circle cx="50" cy="40" r="4.8" fill="var(--coral)" stroke="none"/>
+          </svg>
+          <span class="label">圆心定位</span>
+        </button>
+        <button class="card">
+          <span class="index numeral">02</span><span class="points numeral"></span>
+          <svg class="icon" viewBox="0 0 100 80" aria-hidden="true">
+            <path d="M21 29 81 43" stroke="#a5765c" stroke-width="1.9" stroke-dasharray="2 3.5"/>
+            <path stroke="var(--coral)" d="M58 9 44 71"/>
+            <circle cx="21" cy="29" r="4.8" fill="var(--ink)" stroke="none"/>
+            <circle cx="81" cy="43" r="5.5" stroke="var(--coral)" fill="var(--paper)"/>
+          </svg>
+          <span class="label">镜像对称</span>
+        </button>
+        <button class="card">
+          <span class="index numeral">03</span><span class="points numeral"></span>
+          <svg class="icon" viewBox="0 0 100 80" aria-hidden="true">
+            <path d="M17 24 47 39"/>
+            <path d="M47 39 80 55.5" stroke-dasharray="2 3.3" stroke-width="2.1"/>
+            <circle cx="17" cy="24" r="4.8" fill="var(--ink)" stroke="none"/>
+            <path d="M80 11V70" stroke="var(--coral)"/>
+            <circle cx="80" cy="55.5" r="5.5" stroke="var(--coral)" fill="var(--paper)"/>
+          </svg>
+          <span class="label">直线延伸</span>
+        </button>
+        <button class="card">
+          <span class="index numeral">04</span><span class="points numeral"></span>
+          <svg class="icon" viewBox="0 0 100 80" aria-hidden="true">
+            <g transform="rotate(-16 50 40)">
+              <path d="M28 62V18H72" stroke="#8a715d" stroke-width="1.9" stroke-dasharray="2 3.3"/>
+              <path d="M72 18V62H28" stroke="var(--coral)" stroke-width="2.25" stroke-dasharray="2 3.6"/>
+              <g fill="var(--ink)" stroke="none"><circle cx="28" cy="18" r="4.8"/><circle cx="28" cy="62" r="4.8"/><circle cx="72" cy="18" r="4.8"/></g>
+              <circle cx="72" cy="62" r="5.45" fill="var(--paper)" stroke="var(--coral)"/>
+            </g>
+          </svg>
+          <span class="label">补全正方形</span>
+        </button>
+        <button class="card">
+          <span class="index numeral">05</span><span class="points numeral"></span>
+          <svg class="icon" viewBox="0 0 100 80" aria-hidden="true">
+            <path d="M14 51 17 27 37 12 63 21 85 40 86 51Z" fill="#fbe7d7"/>
+            <path d="M11 51H89"/><path d="M46 51 34 70H58Z" fill="var(--coral)" stroke="none"/>
+          </svg>
+          <span class="label">重心定位</span>
+        </button>
+        <button class="card">
+          <span class="index numeral">06</span><span class="points numeral"></span>
+          <svg class="icon" viewBox="0 0 100 80" aria-hidden="true">
+            <path d="M50 4V15M43 4H57M69 23 76 16"/>
+            <circle cx="50" cy="43" r="28" fill="#fbe7d7"/>
+            <path d="M50 21 A22 22 0 0 1 68 30M50 43 63 31" stroke="var(--coral)"/>
+            <circle cx="50" cy="43" r="4.7" fill="var(--coral)" stroke="none"/>
+          </svg>
+          <span class="label">时间感知</span>
+        </button>
+      </div>
+      <div id="hall" role="group" aria-label="选择闯关项目" hidden></div>
+      <div id="route" hidden>
+        <div class="route-info">
+          <span id="routeStatus"></span><span id="routeBest"></span>
+        </div>
+        <div id="levels" role="group" aria-label="闯关进度"></div>
+      </div>
+      <div id="rules" hidden>
+        <strong id="ruleTitle">每项 <b class="numeral">20</b> 关，<b class="numeral">90</b> 分起，终关 <b class="numeral">95</b> 分</strong>
+        <span id="ruleText">每关仅一次机会，未达标则本轮结束</span>
+        <strong id="victory" hidden>全部 120 关已通过</strong>
+        <span id="victoryStats" hidden></span>
+      </div>
+      <div id="stage" hidden>
+        <div id="prompt"></div>
+        <div id="feedback" hidden>
+          <span class="numeral" id="mark"></span><span class="unit">分</span>
+          <span id="deviation"></span>
+          <span class="legend" id="mine">作答</span><span class="legend correct" id="right">答案</span>
+        </div>
+        <div id="surface" tabindex="0" role="group" aria-describedby="prompt">
+          <svg id="drawing" viewBox="0 0 400 352" aria-hidden="true">
+            <g id="puzzle"></g><g id="solution"></g><g id="guess"></g><g id="exact"></g>
+          </svg>
+        </div>
+      </div>
+      <div id="report" hidden>
+        <div class="summary">
+          <div class="total"><span id="totalLabel">总分</span><big id="total" class="numeral"></big><small id="outOf">/ 600</small></div>
+          <span id="average"></span>
+        </div>
+        <div class="chart" id="chart"><svg id="radar" viewBox="0 0 400 320" aria-hidden="true"></svg></div>
+      </div>
+      <button class="primary" id="primary">
+        <svg class="cup-icon" viewBox="0 0 40 40" aria-hidden="true"><use href="#cup"/></svg><span id="primaryLabel">开始测试</span>
+        <svg class="chevron" id="forward" viewBox="0 0 14 18" aria-hidden="true"><path d="m4 3 6 6-6 6"/></svg>
+      </button>
+      <footer class="foot">
+        <button class="text-button" id="menuReport" hidden>
+          <svg class="small-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 16v-4m4 4V7m4 9v-6"/></svg>
+          查看报告
+        </button>
+        <span id="note">点图选择关卡</span>
+        <button class="text-button" id="reset" hidden>重新测试</button>
+        <button class="text-button" id="retry" hidden>
+          <svg class="small-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3.5 9.5a9 9 0 1 1 1.4 8"/></svg>
+          <span id="retryLabel">重测本项</span>
+        </button>
+        <button class="text-button" id="expand" aria-pressed="false">
+          <span id="expandLabel">全屏体验</span><svg class="chevron" viewBox="0 0 14 18" aria-hidden="true"><path d="m4 3 6 6-6 6"/></svg>
+        </button>
+      </footer>
+    </section>
+    <p id="status" role="status" aria-live="polite" class="a11y"></p>
+  </div>
+</main>
+<dialog id="gateDialog" aria-labelledby="gateTitle" aria-describedby="remaining">
+  <form method="dialog">
+    <svg class="cup-icon" viewBox="0 0 40 40" aria-hidden="true"><use href="#cup"/></svg>
+    <h3 id="gateTitle">闯关模式</h3>
+    <div class="meter" id="gateMeter" aria-hidden="true"></div>
+    <p id="remaining"></p>
+    <p class="prereqs">每项 20 关，过关线从 90 分升至 95 分。<br>每关只有一次机会。</p>
+    <div class="choices">
+      <button value="cancel" autofocus>返回</button>
+      <button value="test" id="gateStart">开始测试</button>
+    </div>
+  </form>
+</dialog>
+<dialog id="resetDialog" aria-labelledby="resetTitle" aria-describedby="resetText">
+  <form method="dialog">
+    <h3 id="resetTitle">重新测试六关？</h3>
+    <p id="resetText">本轮六项测试的成绩将清空，闯关进度会保留。</p>
+    <div class="choices">
+      <button value="cancel" autofocus>取消</button>
+      <button value="reset">重新测试</button>
+    </div>
+  </form>
+</dialog>
+<script id="engine">
+'use strict';
+const Perception = (() => {
+  const W = 400, H = 352;
+  const add = (a,b) => [a[0]+b[0], a[1]+b[1]];
+  const sub = (a,b) => [a[0]-b[0], a[1]-b[1]];
+  const mul = (a,k) => [a[0]*k, a[1]*k];
+  const distance = (a,b) => Math.hypot(a[0]-b[0], a[1]-b[1]);
+  const clamp = (x,lo,hi) => Math.max(lo,Math.min(x,hi));
+
+  // Area-weighted centroid of a polygon of uniform density.
+  function centroid(points) {
+    let area2 = 0, x = 0, y = 0;
+    for (let i=0;i<points.length;i++) {
+      const a=points[i], b=points[(i+1)%points.length];
+      const cross=a[0]*b[1]-a[1]*b[0];
+      area2 += cross;
+      x += (a[0]+b[0])*cross;
+      y += (a[1]+b[1])*cross;
+    }
+    return [x/(3*area2), y/(3*area2)];
+  }
+  // Levels use a stable seed within a run, including when reopened offline.
+  const levels=20;
+  const threshold=level=>level===levels-1 ? 95 : 90+Math.floor(level/4);
+  const mirrorAngles=[0,90,180,270,12,-15,68,108,25,55,-30,130,38,63,113,149,47,-51,79,121];
+  const squareAngles=[0,0,45,45,12,-15,26,-32,8,39,-19,28,36,-9,21,-30,32,18,-24,38];
+  const seconds=[3,4,5,6,3.5,4.5,5.5,6.5,4.2,5.8,7.4,8.6,5.25,6.75,8.25,9.75,7.35,8.65,10.45,12.25];
+  // Upper contours of twenty uniform plates in a 10 × 10 design square.
+  const profiles=[
+    [[5,10]],
+    [[2,9],[8,9]],
+    [[0,6],[4,10],[10,6]],
+    [[1,8],[7,8]],
+    [[2,10]],
+    [[0,9],[5,9],[10,4]],
+    [[1,5],[3,9],[7,7],[10,3]],
+    [[0,10],[4,10],[4,5],[10,5]],
+    [[0,3],[4,10],[6,4],[9,7]],
+    [[0,7],[2,10],[4,5],[9,5],[10,3]],
+    [[1,10],[3,8],[3,3],[8,3],[10,5]],
+    [[0,3],[2,3],[2,6],[5,6],[5,10],[10,10]],
+    [[0,8],[3,9],[4,2],[8,7],[10,4]],
+    [[1,7],[4,10],[6,10],[6,3],[9,3]],
+    [[0,10],[1,10],[3,4],[6,3],[8,9],[10,7]],
+    [[0,5],[2,8],[3,8],[3,2],[7,2],[7,10],[10,10]],
+    [[0,8],[3,8],[4,3],[6,9],[9,3],[10,4]],
+    [[1,9],[2,9],[2,4],[4,4],[4,7],[7,7],[8,2],[10,2]],
+    [[0,2],[2,9],[4,7],[4,2],[5,2],[7,10],[10,6]],
+    [[0,7],[1,10],[2,4],[4,6],[5,2],[6,2],[6,8],[9,9],[10,4]]
+  ];
+  function challenge(id,level,seed) {
+    if(!Number.isInteger(level) || level<0 || level>=levels) throw RangeError('Invalid level');
+    if(id===5) return question(id,seed,level);
+    // Mix the run and level before drawing any random positions.
+    let mix=(seed+Math.imul(level+1,0x9e3779b9))>>>0;
+    mix=Math.imul(mix^(mix>>>16),0x7feb352d);
+    mix=Math.imul(mix^(mix>>>15),0x846ca68b);
+    return question(id,(mix^(mix>>>16))>>>0,level);
+  }
+
+  // Generate the same geometry when reviewing a saved attempt.
+  function question(id,seed,level=null) {
+    const inRun=level!==null;
+    let state=seed;
+    const rand=(lo,hi)=>{
+      state=(Math.imul(state,1664525)+1013904223)>>>0;
+      return lo+(hi-lo)*(state/4294967296);
+    };
+    const sign=()=>rand(0,1)<.5 ? 1 : -1;
+    const angle=()=>rand(0,Math.PI*2);
+    if (id===0) {
+      const radius=inRun?rand(117,139)-level*1.25:rand(86,125), edge=radius+21;
+      const target=[rand(edge,W-edge),rand(edge,H-edge)];
+      const q={id,target,radius,scale:radius};
+      if(inRun && level>=4) {
+        const start=angle(), sweep=(350-10*(level-4))*Math.PI/180;
+        const rim=a=>add(target,mul([Math.cos(a),Math.sin(a)],radius));
+        q.arc=[rim(start),rim(start+sweep)];
+      }
+      return q;
+    }
+    if (id===1) {
+      const a=inRun?(mirrorAngles[level]+(level<4?0:rand(-4,4)))*Math.PI/180:angle();
+      const n=[Math.cos(a),Math.sin(a)], d=[-n[1],n[0]];
+      const foot=[rand(150,250),rand(135,217)], length=inRun?rand(98,111)-level*.65:rand(76,112);
+      const source=sub(foot,mul(n,length)), target=add(foot,mul(n,length));
+      // Intersect each ray of the mirror with the edges of the drawing area.
+      const edge=dir=>{
+        const t=Math.min(...dir.map((v,k)=>Math.abs(v)<1e-10?Infinity:
+          ((v>0 ? (k===0?W:H)-22 : 22)-foot[k])/v));
+        return add(foot,mul(dir,t));
+      };
+      return {id,source,target,foot,n,d,start:edge(d),end:edge(mul(d,-1)),scale:length};
+    }
+    if (id===2) {
+      const reverse=sign()<0, up=sign()<0;
+      const x=rand(40,78), x2=rand(265,338);
+      const y=rand(46,124), y2=inRun?rand(180,218)+level*4.4:rand(217,308);
+      const source=[reverse?W-x:x,up?H-y:y];
+      const target=[reverse?W-x2:x2,up?H-y2:y2];
+      const visible=inRun ? .66-level*.023 : rand(.37,.56);
+      const tip=add(source,mul(sub(target,source),visible));
+      return {id,source,target,tip,scale:distance(tip,target)};
+    }
+    if (id===3) {
+      const length=inRun?rand(172,199)-level*1.9:rand(132,193);
+      const tilt=inRun?(squareAngles[level]+(level<4?0:rand(-3,3)))*Math.PI/180:rand(.14,1.43);
+      const a=tilt+Math.floor(rand(0,4))*Math.PI/2;
+      const u=mul([Math.cos(a),Math.sin(a)],length/2), v=[-u[1],u[0]];
+      const e=Math.abs(u[0])+Math.abs(u[1])+26;
+      const mid=[rand(e,W-e),rand(e,H-e)];
+      const A=sub(sub(mid,u),v), B=sub(add(mid,u),v), C=add(add(mid,u),v);
+      const target=add(A,sub(C,B));
+      return {id,A,B,C,target,scale:length,guides:!inRun || level<8?2:level<14?1:0};
+    }
+    if (id===4) {
+      const left=rand(27,72), right=rand(328,373), base=rand(249,279);
+      const span=right-left, height=rand(145,207), flip=sign()<0;
+      const profile=inRun?[[0,0],...profiles[level].map(([x,y])=>[x/10,y/10]),[1,0]]:[[0,0],[rand(.015,.11),rand(.58,.86)],[rand(.14,.31),1],
+        [rand(.38,.58),rand(.52,.95)],[rand(.72,.92),rand(.22,.49)],[1,0]];
+      const points=profile.map(([x,y])=>[left+(flip?1-x:x)*span,base-y*height]);
+      const center=centroid(points);
+      return {id,points,center,base,left,right,target:[center[0],base],scale:span/2};
+    }
+    const target=inRun ? seconds[level]+(seed&1) : seed===0 ? 5 : Math.floor(rand(3,9));
+    return {id:5,target,scale:target};
+  }
+
+  function project(q,p) {
+    if(q.id===2) return [q.target[0],clamp(p[1],8,H-8)];
+    if(q.id===4) return [clamp(p[0],q.left,q.right),q.base];
+    return [clamp(p[0],8,W-8),clamp(p[1],8,H-8)];
+  }
+
+  function assess(q,answer) {
+    const delta=q.id===5 ? Math.abs(answer-q.target) : distance(answer,q.target);
+    const percent=delta/q.scale*100;
+    return {delta,percent,score:Math.max(0,100-Math.round(percent))};
+  }
+  function restore(id,record,level=null) {
+    if(!record || !Number.isInteger(record.seed) || record.seed<0 || record.seed>4294967295) return null;
+    const q=level===null?question(id,record.seed):challenge(id,level,record.seed), a=record.answer;
+    if(id===5) {
+      if(!Number.isFinite(a) || a<0 || a>86400) return null;
+    } else if(!Array.isArray(a) || a.length!==2 || !a.every(Number.isFinite) ||
+       distance(project(q,a),a)>1e-6) return null;
+    return {seed:record.seed,answer:a,q,...assess(q,a)};
+  }
+
+  // Only answers are saved. Unlocks and pass/fail are always derived from them.
+  function runState(id,data) {
+    if(!data || !Number.isInteger(data.seed) || data.seed<0 || data.seed>4294967295 ||
+       !Array.isArray(data.answers) || data.answers.length>levels) return null;
+    let passed=0;
+    const history=[];
+    for(const [level,answer] of data.answers.entries()) {
+      if(level!==passed) return null;
+      const result=restore(id,{seed:data.seed,answer},level);
+      if(!result) return null;
+      history.push(result);
+      if(result.score>=threshold(level)) passed++;
+    }
+    const failed=passed<history.length, complete=passed===levels;
+    const best=Number.isInteger(data.best) && data.best<=levels?Math.max(data.best,passed):passed;
+    const clockAt=id===5 && !failed && !complete && Number.isSafeInteger(data.clockAt) && data.clockAt>0 ? data.clockAt : 0;
+    return {seed:data.seed,history,passed,best,failed,complete,clockAt};
+  }
+  function recordAttempt(id,run,level,answer) {
+    if(!run || run.failed || run.complete || run.passed!==level || (id===5 && !run.clockAt)) return null;
+    return runState(id,{seed:run.seed,best:run.best,answers:[...run.history.map(r=>r.answer),answer]});
+  }
+  return {W,H,add,sub,mul,distance,centroid,question,project,assess,restore,
+          levels,threshold,challenge,runState,recordAttempt};
+})();
+</script>
+<script>
+'use strict';
+(() => {
+  const $ = id=>document.getElementById(id);
+  const E=Perception;
+  const cards=[...document.querySelectorAll('.card')];
+  const names=cards.map(b=>b.querySelector('.label').textContent);
+  const prompts=[
+    '标出圆的中心',
+    '标出绿点关于橙线的对称点',
+    '延长绿线，标出它与橙线的交点',
+    '标出正方形缺少的那个顶点',
+    '移动支点，让均匀薄板平衡',
+    '开始后默数目标时长，再点停止'
+  ];
+  const ink='var(--ink)', paper='var(--paper)', accent='var(--coral)', green='var(--green)';
+  const key='perception.six.v1';
+  const load=()=>{
+    try {
+      const data=JSON.parse(localStorage.getItem(key));
+      if(Array.isArray(data) && data.length===6) return data.map((r,id)=>E.restore(id,r));
+    } catch { /* The game also works with storage disabled. */ }
+    return Array(6).fill(null);
+  };
+  const results=load();
+  function save() {
+    const data=results.map(r=>r && ({seed:r.seed,answer:r.answer}));
+    try { localStorage.setItem(key,JSON.stringify(data)); } catch {}
+  }
+  const count=()=>results.filter(Boolean).length;
+  let screen='menu', id=0, seed, q, answer, fromReport=false;
+  let started=null, dragging=null;
+  const field=$('surface');
+  const base=$('puzzle'), solution=$('solution'), guess=$('guess');
+
+  const trialKey='perception.challenge.v1.';
+  const memory=new Map();
+  function getLocal(k) {
+    if(memory.has(k)) return memory.get(k);
+    try { return localStorage.getItem(k); } catch { return null; }
+  }
+  function putLocal(k,value) {
+    try { localStorage.setItem(k,value); memory.delete(k); }
+    catch { memory.set(k,value); }
+  }
+  function unlocked() {
+    if(count()===6) {
+      if(getLocal(trialKey+'unlocked')!=='1') putLocal(trialKey+'unlocked','1');
+      return true;
+    }
+    return getLocal(trialKey+'unlocked')==='1';
+  }
+  let run=null, level=0, recap=false;
+  const randomSeed=()=>(Math.random()*4294967296)>>>0;
+  function readRun(i) {
+    try { return E.runState(i,JSON.parse(getLocal(trialKey+i))); } catch { return null; }
+  }
+  function saveRun(i,r) {
+    putLocal(trialKey+i,JSON.stringify({
+      seed:r.seed,best:r.best,clockAt:r.clockAt,answers:r.history.map(entry=>entry.answer)
+    }));
+  }
+  function newRun(i,last=null) {
+    let seed=randomSeed();
+    if(last && (seed===last.seed || (i===5 && (seed&1)===(last.seed&1)))) seed=(seed+1)>>>0;
+    const fresh=E.runState(i,{seed,answers:[],best:last?last.best:0});
+    saveRun(i,fresh);
+    return fresh;
+  }
+  // Discard stale controls after a submission or a new run in another tab.
+  function current() {
+    const saved=readRun(id);
+    if(run && saved && saved.seed===run.seed && saved.history.length===run.history.length &&
+       saved.clockAt===run.clockAt) return true;
+    route(id);
+    return false;
+  }
+
+  function svg(parent,name,props,content) {
+    const el=document.createElementNS('http://www.w3.org/2000/svg',name);
+    for(const [k,v] of Object.entries(props)) el.setAttribute(k,v);
+    if(content!==undefined) el.textContent=content;
+    parent.append(el);
+    return el;
+  }
+  const line=(layer,[x1,y1],[x2,y2],attrs={})=>svg(layer,'line',{x1,y1,x2,y2,...attrs});
+  const dot=(layer,[cx,cy],r,fill=ink,attrs={})=>svg(layer,'circle',{cx,cy,r,stroke:'none',fill,...attrs});
+  const shape=(layer,points,attrs={},closed=false)=>svg(layer,closed?'polygon':'polyline',{
+    points:points.map(p=>p.join(',')).join(' '), ...attrs
+  });
+  const label=(layer,x,y,text,cls)=>svg(layer,'text',{x,y,class:cls},text);
+  const radial=(x,y,r,i,n=6)=>[x+r*Math.sin(i*Math.PI*2/n),y-r*Math.cos(i*Math.PI*2/n)];
+  for(let i=0;i<96;i++) {
+    line($('ticks'),radial(0,0,i%4?225:216,i,96),radial(0,0,232,i,96),{'stroke-width':i%4?1:2});
+  }
+  function buttonLabel(text,enabled=true,forward=true) {
+    $('primaryLabel').textContent=text;
+    $('primary').dataset.challenge=String(screen==='report' && count()===6);
+    $('primary').disabled=!enabled;
+    $('forward').style.display=forward?'':'none';
+  }
+  function announce(text) { $('status').textContent=text; }
+  function heading(mode,title,position,nav,note,focusTitle=true) {
+    screen=mode;
+    dragging=null;
+    started=null;
+    const trial=!!run || mode==='hall';
+    const playing=mode==='play' || mode==='review';
+    const limit=run?E.levels:mode==='hall'?names.length*E.levels:6;
+    $('panel').dataset.part=trial?'trial':'test';
+    $('panel').dataset.screen=mode;
+    $('menu').hidden=mode!=='menu';
+    $('stage').hidden=!playing;
+    $('report').hidden=mode!=='report';
+    $('hall').hidden=$('rules').hidden=mode!=='hall';
+    $('route').hidden=mode!=='route';
+    $('primary').hidden=mode==='hall';
+    $('number').textContent=position;
+    $('limit').textContent=limit;
+    $('title').textContent=title;
+    $('navLabel').textContent=nav;
+    $('navigate').removeAttribute('aria-label');
+    $('navigate').removeAttribute('aria-haspopup');
+    $('menuReport').hidden=mode!=='menu' || count()===6;
+    $('navigate').disabled=false;
+    $('note').textContent=note;
+    $('note').dataset.tone='';
+    $('reset').hidden=mode!=='report' || count()!==6;
+    $('retry').hidden=mode!=='review' || trial;
+    $('note').hidden=!$('retry').hidden || !$('reset').hidden || !$('menuReport').hidden;
+    const prefix=playing?'第 ':mode==='hall'?'累计最佳 ':'已完成 ';
+    $('counter').setAttribute('aria-label',prefix+position+' 关，共 '+limit+' 关');
+    const size=run?E.levels:6;
+    const meter=$('meter');
+    if(meter.children.length!==size) {
+      meter.style.gridTemplateColumns='repeat('+size+',1fr)';
+      meter.replaceChildren(...Array.from({length:size},()=>document.createElement('i')));
+    }
+    [...meter.children].forEach((part,i)=>{
+      const active=playing && i===(run?level:id);
+      const done=run?i<run.passed:mode==='hall'?false:!!results[i];
+      part.className=active && (!run || mode==='play' || !done)?'active':done?'filled':'';
+      part.style.backgroundImage='';
+    });
+    $('panel').classList.remove('enter');
+    void $('panel').offsetWidth;
+    $('panel').classList.add('enter');
+    if(focusTitle) $('title').focus({preventScroll:true});
+  }
+  function home(initial=false) {
+    const n=count();
+    fromReport=false;
+    run=null;
+    const open=unlocked();
+    heading('menu','选择关卡',n,open?'进入闯关':'闯关','点图查看或重试',!initial);
+    $('navigate').dataset.locked=String(!open);
+    if(!open) {
+      $('navigate').setAttribute('aria-label','闯关模式，尚未解锁，查看解锁进度');
+      $('navigate').setAttribute('aria-haspopup','dialog');
+    }
+    cards.forEach((button,i)=>{
+      const result=results[i];
+      button.querySelector('.points').textContent=result?result.score:'';
+      button.setAttribute('aria-label',names[i]+'，'+(result?result.score+' 分，查看或重试':'未测试'));
+    });
+    buttonLabel(n===6?'查看总分':n?'继续测试':'开始测试');
+  }
+  function span(parent,cls,text='') {
+    const node=document.createElement('span');
+    node.className=cls;
+    node.textContent=text;
+    parent.append(node);
+    return node;
+  }
+  const averageScore=entries=>(entries.reduce((sum,r)=>sum+r.score,0)/entries.length).toFixed(1);
+  function hall() {
+    if(!unlocked()) return report();
+    run=null;
+    const records=names.map((_,i)=>readRun(i));
+    const total=records.reduce((s,r)=>s+(r?r.best:0),0);
+    const perfect=records.every(r=>r?.complete);
+    heading('hall','闯关模式',total,'返回报告',perfect?'选择项目回看成绩':'选择闯关项目');
+    $('rules').dataset.won=perfect?'yes':'no';
+    $('ruleTitle').hidden=$('ruleText').hidden=perfect;
+    $('victory').hidden=$('victoryStats').hidden=!perfect;
+    if(perfect) {
+      const all=records.flatMap(r=>r.history);
+      const full=all.filter(r=>r.score===100).length;
+      $('victoryStats').textContent='平均 '+averageScore(all)+' 分 · '+full+' 关满分';
+    }
+    $('hall').replaceChildren();
+    records.forEach((r,i)=>{
+      const b=document.createElement('button');
+      b.className='course';
+      b.append(cards[i].querySelector('.icon').cloneNode(true));
+      const name=span(b,'course-name',names[i]);
+      const track=span(name,'course-track');
+      const fill=document.createElement('i');
+      const best=r?r.best:0;
+      const progress=(best/E.levels*100)+'%';
+      fill.style.width=progress;
+      track.append(fill);
+      $('meter').children[i].style.backgroundImage='linear-gradient(to right,var(--green) '+progress+',transparent '+progress+')';
+      const status=r?.complete?'已通关':r?.failed?'止步第 '+(r.passed+1)+' 关':
+        r?.clockAt?'计时中':r?.passed?'第 '+(r.passed+1)+' 关':'未开始';
+      const info=span(b,'course-info',status);
+      info.dataset.out=String(!!r?.failed);
+      const high=document.createElement('small');
+      high.textContent='最佳 '+best+' / '+E.levels;
+      info.append(high);
+      b.setAttribute('aria-label',names[i]+'，'+status+'，最佳通过 '+best+' 关');
+      b.addEventListener('click',()=>route(i));
+      $('hall').append(b);
+    });
+    announce(perfect?'全部关卡通过。'+$('victoryStats').textContent:'闯关模式。累计最佳 '+total+' 关。每关仅一次机会。');
+  }
+  const symbols={
+    locked:'M5 10h14v11H5z M8 10V7a4 4 0 0 1 8 0v3 M12 14v3',
+    passed:'M3 12l6 6L21 5',
+    failed:'M5 5l14 14M19 5 5 19',
+    next:'M6 4v16M6 5h13l-3 4 3 4H6'
+  };
+  function route(i) {
+    if(!unlocked()) return home();
+    id=i;
+    run=readRun(i) || newRun(i);
+    const {passed,failed,complete,best,clockAt}=run;
+    const next=passed+1;
+    const note=complete || failed?'点关卡回看成绩':'每关仅一次机会';
+    heading('route',names[i],passed,'切换项目',note);
+    const status=complete?'已通过全部 20 关':failed?'第 '+next+' 关未达标 · 本轮结束':
+      clockAt?'第 '+next+' 关 · 计时中':'第 '+next+' 关 · '+E.threshold(passed)+' 分过关';
+    $('routeStatus').textContent=status;
+    $('routeStatus').dataset.out=String(failed);
+    $('routeBest').textContent=complete?'平均 '+averageScore(run.history)+' 分':'最佳 '+best+' 关';
+    $('levels').replaceChildren();
+    for(let k=0;k<E.levels;k++) {
+      const entry=run.history[k];
+      const state=k<passed?'passed':entry?'failed':k===passed?'next':'locked';
+      const b=document.createElement('button');
+      b.className='level';
+      b.dataset.state=state;
+      b.disabled=state==='locked';
+      span(b,'numeral',String(k+1).padStart(2,'0'));
+      const value=document.createElement('small');
+      value.textContent=(entry?entry.score:E.threshold(k))+' 分';
+      b.append(value);
+      const icon=svg(b,'svg',{viewBox:'0 0 24 24','aria-hidden':true});
+      svg(icon,'path',{d:symbols[state]});
+      const action=entry?(state==='passed'?'已通过':'未达标')+'，得分 '+entry.score+' 分，查看成绩':
+        (b.disabled?'未解锁':'进入关卡')+'，需 '+E.threshold(k)+' 分';
+      b.setAttribute('aria-label','第 '+(k+1)+' 关，'+action);
+      b.addEventListener('click',()=>{
+        if(screen!=='route' || !current()) return;
+        if(entry) showAttempt(k,true);
+        else if(k===run.passed) startLevel();
+      });
+      $('levels').append(b);
+    }
+    buttonLabel(complete?'返回闯关模式':failed?'从第 1 关开启新一轮':clockAt?'返回计时':'开始第 '+next+' 关');
+    announce(names[i]+'。'+status+'。'+note);
+  }
+  function startLevel() {
+    if(!run || run.failed || run.complete || !current()) return;
+    level=run.passed;
+    recap=false;
+    q=E.challenge(id,level,run.seed);
+    heading('play',names[id],level+1,'关卡进度',E.threshold(level)+' 分过关 · 仅一次');
+    presentQuestion();
+    if(run.clockAt) {
+      started=performance.now()-Math.max(0,Date.now()-run.clockAt);
+      runningClock();
+    }
+  }
+  function showAttempt(k,history=false) {
+    level=k;
+    recap=history;
+    const result=run.history[k];
+    const pass=result.score>=E.threshold(k);
+    const note=(pass?'已通过':'未达标')+' · 过关线 '+E.threshold(k)+' 分';
+    heading('review',names[id],k+1,'关卡进度',note);
+    $('note').dataset.tone=pass?'ok':'bad';
+    showAnswer(result);
+    buttonLabel(recap?'返回关卡进度':!pass?'本轮结束，查看成绩':run.complete?'20 关全部通过':'进入第 '+(k+2)+' 关');
+    announce(names[id]+'，第 '+(k+1)+' 关，得分 '+result.score+' 分。'+note);
+  }
+  function routeAction() {
+    if(!current()) return;
+    if(run.complete) return hall();
+    if(run.failed) run=newRun(id,run);
+    startLevel();
+  }
+
+  function renderClock() {
+    base.textContent='';
+    const tested=screen==='review';
+    const dial=svg(base,'g',{'stroke-width':3.6});
+    line(dial,[200,30],[200,54]);
+    line(dial,[187,29],[213,29],{'stroke-width':6});
+    line(dial,[282,89],[296,75]);
+    line(dial,[290,69],[302,81],{'stroke-width':5});
+    dot(dial,[200,170],116,'#fff9ef',{stroke:ink});
+    for(let i=0;i<60;i++) {
+      line(dial,radial(200,170,i%5?101:94,i,60),radial(200,170,106,i,60),
+        {stroke:i%5?'#d9cbbc':ink,'stroke-width':i%5?1.4:2.4});
+    }
+    label(dial,200,133,tested?'实际用时':'目标时长','watch-text');
+    const seconds=tested?answer.toFixed(2):String(q.target);
+    const num=label(dial,200,201,seconds,'seconds');
+    if(seconds.length>5) num.style.fontSize=(296/seconds.length)+'px';
+    label(dial,200,235,'秒','watch-text');
+    let note=started===null?'准备就绪':'计时中';
+    if(tested) note='目标 '+q.target+' 秒';
+    label(dial,200,328,note,'comparison');
+    field.setAttribute('aria-label',tested?note+'，实际 '+seconds+' 秒':'目标 '+q.target+' 秒，'+(started===null?'开始计时':'停止计时'));
+  }
+  function drawQuestion() {
+    base.textContent='';
+    solution.textContent='';
+    $('exact').textContent='';
+    guess.textContent='';
+    const point=p=>dot(base,p,6.6,ink);
+    switch(id) {
+      case 0:
+        if(q.arc) {
+          svg(base,'path',{d:'M'+q.arc[0]+' A'+q.radius+' '+q.radius+' 0 1 1 '+q.arc[1],'stroke-width':3.6});
+        } else dot(base,q.target,q.radius,'#fffbf4',{stroke:ink,'stroke-width':3.6});
+        break;
+      case 1:
+        line(base,q.start,q.end,{stroke:accent,'stroke-width':3.5});
+        point(q.source);
+        break;
+      case 2:
+        line(base,[q.target[0],22],[q.target[0],330],{stroke:accent});
+        line(base,q.source,q.tip,{'stroke-width':4});point(q.source);
+        break;
+      case 3:
+        if(q.guides) shape(base,[q.A,q.B,q.C].slice(0,q.guides+1),{'stroke-dasharray':'5 6','stroke-width':2.55});
+        [q.A,q.B,q.C].forEach(point);
+        break;
+      case 4:
+        shape(base,q.points,{fill:'#f8dfc9',stroke:ink},true);
+        line(base,[q.left-6,q.base],[q.right+6,q.base],{'stroke-width':4});
+        break;
+      case 5:renderClock();break;
+    }
+  }
+  function drawGuess() {
+    guess.textContent='';
+    if(answer===null || id===5) return;
+    const [x,y]=answer;
+    if(id===4) {
+      shape(guess,[[x,y+2],[x-16,y+28],[x+16,y+28]],{fill:accent,stroke:accent,'stroke-width':1.2},true);
+      return;
+    }
+    const group=svg(guess,'g',{class:'indicator'});
+    dot(group,answer,9,'none',{stroke:paper,'stroke-width':5});
+    dot(group,answer,9,'none',{stroke:accent,'stroke-width':2.9});
+    if(screen==='play') {
+      dot(group,answer,2.6,accent);
+      for(let k=0;k<4;k++) line(group,radial(x,y,13,k,4),radial(x,y,19,k,4));
+    }
+  }
+  function reveal() {
+    if(id===5) return;
+    const layer=svg(solution,'g',{class:'reveal'});
+    const dash={class:'reference'};
+    if(id===0) {
+      const [x,y]=q.target;
+      if(q.arc) dot(layer,q.target,q.radius,'none',dash);
+      line(layer,[x-q.radius,y],[x+q.radius,y],dash);
+      line(layer,[x,y-q.radius],[x,y+q.radius],dash);
+    } else if(id===1) {
+      line(layer,q.source,q.target,dash);
+      const first=E.add(q.foot,E.mul(q.n,11)), last=E.add(q.foot,E.mul(q.d,11));
+      shape(layer,[first,E.add(first,E.mul(q.d,11)),last],{stroke:green,'stroke-width':1.7});
+    } else if(id===2) {
+      line(layer,q.tip,q.target,dash);
+    } else if(id===3) {
+      shape(layer,[q.A,q.target,q.C],dash);
+      if(q.guides<2) line(layer,q.B,q.C,dash);
+      if(!q.guides) line(layer,q.A,q.B,dash);
+    } else {
+      line(layer,q.center,q.target,dash);
+      dot(layer,q.center,5.2,green);
+    }
+    if(E.distance(answer,q.target)>13) {
+      line(layer,q.target,answer,{stroke:accent,'stroke-width':1.7,'stroke-dasharray':'2 4'});
+    }
+    dot($('exact'),q.target,5.4,green,{stroke:paper,'stroke-width':1.5});
+  }
+
+  function choose(index,source='menu') {
+    if(results[index]) review(index,source==='report');
+    else play(index,source==='report');
+  }
+  function play(index,back=false) {
+    run=null;
+    id=index;
+    fromReport=back;
+    heading('play',names[id],id+1,back?'返回报告':'选择关卡',id===5?'轻触表盘也可操作':'点按或拖动定位');
+    const old=results[id];
+    seed=id===5 && !old ? 0 : randomSeed();
+    q=E.question(id,seed);
+    if (old && id===5 && old.q.target===q.target) {
+      seed=(seed+512)>>>0;
+      q=E.question(id,seed);
+    }
+    presentQuestion();
+  }
+  function presentQuestion() {
+    answer=null;
+    $('prompt').hidden=false;
+    $('prompt').textContent=q.arc?'标出这段圆弧的圆心':prompts[id];
+    $('feedback').hidden=true;
+    field.tabIndex=0;
+    field.setAttribute('aria-label',names[id]+'作答区');
+    field.setAttribute('aria-describedby','prompt');
+    field.dataset.mode=['pick','pick','vertical','pick','balance','timer'][id];
+    drawQuestion();
+    if(id===5) buttonLabel('开始计时',true,false);
+    else buttonLabel('确认位置',false,false);
+    announce(names[id]+'。'+(run?'第 '+(level+1)+' 关，'+$('note').textContent+'。':'')+
+      $('prompt').textContent+(id===5?'，目标 '+q.target+' 秒':''));
+  }
+  function review(index,back=false) {
+    id=index;
+    fromReport=back;
+    run=null;
+    heading('review',names[id],id+1,'选择关卡','');
+    const result=results[id];
+    showAnswer(result);
+    buttonLabel(count()===6?'查看总分':back?'返回报告':'下一关');
+    announce(names[id]+'，'+result.score+' 分，'+$('deviation').textContent);
+  }
+  function showAnswer(result) {
+    q=result.q;
+    answer=result.answer;
+    field.tabIndex=-1;
+    field.dataset.mode='result';
+    field.removeAttribute('aria-describedby');
+    field.setAttribute('aria-label','作答结果');
+    $('prompt').hidden=true;
+    $('feedback').hidden=false;
+    $('mark').textContent=result.score;
+    $('mine').hidden=$('right').hidden=id===5;
+    const delta=id===5?(result.delta<.005?'正好命中':(answer>q.target?'晚了 ':'早了 ')+result.delta.toFixed(2)+' 秒')
+      :'偏差 '+result.percent.toFixed(1)+'%';
+    $('deviation').textContent=delta;
+    drawQuestion();
+    reveal();
+    drawGuess();
+  }
+  function submit() {
+    if(screen!=='play' || answer===null) return;
+    if(run) {
+      if(!current()) return;
+      const next=E.recordAttempt(id,run,level,answer);
+      if(!next) return route(id);
+      run=next;
+      saveRun(id,run);
+      showAttempt(level);
+      return;
+    }
+    results[id]={q,seed,answer,...E.assess(q,answer)};
+    save();
+    unlocked();
+    review(id,fromReport);
+  }
+  function runningClock() {
+    if(run) {
+      $('navigate').disabled=true;
+      $('navLabel').textContent='计时中';
+    }
+    buttonLabel('停止计时',true,false);
+    renderClock();
+    announce('计时中');
+  }
+  function timer() {
+    if(screen!=='play' || id!==5) return;
+    const now=performance.now();
+    if(started===null) {
+      if(run) {
+        if(!current()) return;
+        run.clockAt=Date.now();
+        saveRun(id,run);
+      }
+      started=now;
+      runningClock();
+    } else {
+      // Some phones pause the monotonic clock while the screen is locked.
+      const elapsed=Math.max(now-started,run?Date.now()-run.clockAt:0);
+      answer=Math.min(86400,elapsed/1000);
+      submit();
+    }
+  }
+  document.addEventListener('visibilitychange',()=>{
+    if(!run && document.hidden && screen==='play' && id===5 && started!==null) {
+      started=null;
+      buttonLabel('开始计时',true,false);
+      renderClock();
+    }
+  });
+  function report() {
+    run=null;
+    const n=count();
+    const sum=results.reduce((s,r)=>s+(r?r.score:0),0);
+    heading('report','测试报告',n,'选择关卡',n?'点图查看或重试':'点图选择关卡');
+    $('totalLabel').textContent=n===6?'总分':'已完成';
+    $('total').textContent=n===6?sum:n;
+    $('outOf').textContent=n===6?'/ 600':'/ 6';
+    $('average').textContent=n?(n===6?'平均 ':'已测平均 ')+(sum/n).toFixed(1)+' 分':'每关满分 100 分';
+    const radar=$('radar');
+    radar.textContent='';
+    const axes=[0,1,2,3,4,5], ring=r=>axes.map(i=>radial(200,160,r,i));
+    for(const radius of [26,52,78,104]) {
+      shape(radar,ring(radius),{stroke:radius===104?'#9db7ac':'#dbcbbc','stroke-width':1.3},true);
+    }
+    ring(104).forEach(p=>line(radar,[200,160],p,{stroke:'#d1c7b7','stroke-dasharray':'3 4','stroke-width':1.4}));
+    const values=results.map((r,i)=>radial(200,160,(r?r.score:0)*1.04,i));
+    if(n) shape(radar,values,{fill:'#278b7329',stroke:green,'stroke-width':2.6},true);
+    values.forEach((point,i)=>{
+      if(results[i]) dot(radar,point,4.7,accent,{stroke:paper,'stroke-width':1.6});
+    });
+    $('chart').querySelectorAll('.axis').forEach(b=>b.remove());
+    const positions=[[50,9.1],[86.8,32.5],[86.8,67.5],[50,90.7],[13.2,67.5],[13.2,32.5]];
+    axes.forEach(i=>{
+      const b=document.createElement('button');
+      b.className='axis';
+      b.style.left=positions[i][0]+'%';
+      b.style.top=positions[i][1]+'%';
+      const label=document.createElement('span'),value=document.createElement('span');
+      label.textContent=names[i];
+      value.className=results[i]?'numeral':'pending';
+      value.textContent=results[i]?results[i].score:'未测';
+      b.append(label,value);
+      b.addEventListener('click',()=>choose(i,'report'));
+      $('chart').append(b);
+    });
+    buttonLabel(n===6?'进入闯关':n?'继续测试':'开始测试');
+    announce(n===6?'总分 '+sum+' 分，满分 600 分':'已完成 '+n+' 关');
+  }
+  function next(after=-1) {
+    for(let i=1;i<=6;i++) {
+      const k=(after+i)%6;
+      if(!results[k]) {play(k);return;}
+    }
+    report();
+  }
+  function navigate() {
+    if($('navigate').disabled) return;
+    if(screen==='hall') report();
+    else if(screen==='route') hall();
+    else if(run) route(id);
+    else if(screen==='menu') unlocked()?hall():showGate();
+    else if(screen==='play' && fromReport) report();
+    else home();
+  }
+  function reset() {
+    results.fill(null);
+    save();
+    play(0);
+  }
+  const gate=$('gateDialog');
+  function showGate() {
+    const n=count();
+    const remaining=(n?'再完成 ':'完成 ')+(6-n)+' 项测试即可解锁';
+    if(typeof gate.showModal!=='function') {
+      if(window.confirm(remaining+'，现在开始吗？')) next();
+      return;
+    }
+    $('gateMeter').replaceChildren(...[...$('meter').children].map(part=>part.cloneNode()));
+    $('remaining').textContent=remaining;
+    $('gateStart').textContent=n?'继续测试':'开始测试';
+    gate.returnValue='';
+    gate.showModal();
+  }
+  gate.addEventListener('close',()=>{ if(gate.returnValue==='test') next(); });
+  $('menuReport').addEventListener('click',report);
+  const dialog=$('resetDialog');
+  dialog.addEventListener('close',()=>{ if(dialog.returnValue==='reset') reset(); });
+  function mainAction() {
+    if(screen==='menu') next();
+    else if(screen==='route') routeAction();
+    else if(screen==='play') id===5?timer():submit();
+    else if(screen==='review' && run) {
+      if(recap || run.failed || run.complete) route(id);
+      else startLevel();
+    }
+    else if(screen==='review') fromReport?report():next(id);
+    else if(screen==='report') count()===6?hall():next();
+  }
+  $('reset').addEventListener('click',()=>{
+    if(screen!=='report' || count()!==6) return;
+    if(typeof dialog.showModal!=='function') {
+      if(window.confirm('清空本轮六项测试成绩？闯关进度会保留。')) reset();
+      return;
+    }
+    dialog.returnValue='';
+    dialog.showModal();
+  });
+  cards.forEach((b,i)=>b.addEventListener('click',()=>choose(i)));
+  $('navigate').addEventListener('click',navigate);
+  $('primary').addEventListener('click',mainAction);
+  $('retry').addEventListener('click',()=>{
+    if(!run && screen==='review') play(id,fromReport);
+  });
+
+  // Transform pointer coordinates through the SVG's actual viewport. This
+  // includes the margins from preserveAspectRatio and any full-screen resize.
+  function place(x,y) {
+    const ctm=$('drawing').getScreenCTM();
+    if(!ctm) return;
+    const point=$('drawing').createSVGPoint();
+    point.x=x;point.y=y;
+    const pos=point.matrixTransform(ctm.inverse());
+    setAnswer([pos.x,pos.y]);
+  }
+  function setAnswer(p) {
+    answer=E.project(q,p);
+    drawGuess();
+    $('primary').disabled=false;
+    const x=Math.round(answer[0]/E.W*100),y=Math.round(answer[1]/E.H*100);
+    field.setAttribute('aria-label',id===2?'纵向 '+y+'%':id===4?'横向 '+x+'%':'横向 '+x+'%，纵向 '+y+'%');
+  }
+  function picking() { return screen==='play' && id!==5; }
+  field.addEventListener('pointerdown',e=>{
+    if(!picking() || !e.isPrimary || e.button!==0) return;
+    dragging=e.pointerId;
+    field.setPointerCapture(e.pointerId);
+    place(e.clientX,e.clientY);
+  });
+  field.addEventListener('pointermove',e=>{
+    if(picking() && e.pointerId===dragging) place(e.clientX,e.clientY);
+  });
+  field.addEventListener('pointerup',e=>{
+    if(picking() && e.pointerId===dragging) {
+      place(e.clientX,e.clientY);
+      dragging=null;
+    }
+  });
+  for(const event of ['pointercancel','lostpointercapture']) {
+    field.addEventListener(event,e=>{ if(e.pointerId===dragging) dragging=null; });
+  }
+  field.addEventListener('click',e=>{
+    if(id===5) timer();
+    else if(picking() && !('PointerEvent' in window)) place(e.clientX,e.clientY);
+  });
+  const arrows={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]};
+  document.addEventListener('keydown',e=>{
+    if(e.isComposing || e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented || dialog.open || gate.open) return;
+    if(e.key==='Escape') {
+      if(document.fullscreenElement || document.webkitFullscreenElement) return;
+      if(document.documentElement.classList.contains('focus')) applyFocus(false);
+      else if(screen!=='menu') navigate();
+      return;
+    }
+    if((screen==='menu' || screen==='hall') && /^[1-6]$/.test(e.key) && !e.repeat) {
+      const index=Number(e.key)-1;
+      screen==='hall'?route(index):choose(index);
+      return;
+    }
+    if(screen==='play' && id!==5 && arrows[e.key]) {
+      e.preventDefault();
+      const direction=arrows[e.key];
+      let step=E.mul(direction,e.shiftKey?8:1);
+      if(id===2) step=[0,step[0]+step[1]];
+      if(id===4) step=[step[0]-step[1],0];
+      setAnswer(E.add(answer || [E.W/2,E.H/2],step));
+      field.focus({preventScroll:true});
+      return;
+    }
+    if(e.key!=='Enter' && e.key!==' ') return;
+    if(e.repeat) { e.preventDefault();return; }
+    if(e.target.closest('button')) return;
+    if(screen==='play' || screen==='review' || screen==='route') {e.preventDefault();mainAction();}
+  });
+
+  const root=document.documentElement;
+  function applyFocus(on) {
+    root.classList.toggle('focus',on);
+    $('expandLabel').textContent=on?'退出全屏':'全屏体验';
+    $('expand').setAttribute('aria-pressed',String(on));
+  }
+  function nativeFull() { return document.fullscreenElement || document.webkitFullscreenElement; }
+  for(const event of ['fullscreenchange','webkitfullscreenchange']) {
+    document.addEventListener(event,()=>applyFocus(Boolean(nativeFull())));
+  }
+  $('expand').addEventListener('click',async()=>{
+    if(nativeFull()) {
+      const exit=document.exitFullscreen || document.webkitExitFullscreen;
+      if(exit) { try { await exit.call(document); } catch {} }
+      applyFocus(Boolean(nativeFull()));
+      return;
+    }
+    if(root.classList.contains('focus')) {applyFocus(false);return;}
+    // Embedded browsers and some phones only support expanding within the tab.
+    applyFocus(true);
+    const request=root.requestFullscreen || root.webkitRequestFullscreen;
+    if(request && (document.fullscreenEnabled || document.webkitFullscreenEnabled)) {
+      try { await request.call(root); } catch { applyFocus(true); }
+    }
+  });
+  window.addEventListener('storage',event=>{
+    if(!event.key?.startsWith(trialKey)) return;
+    if(screen==='hall') hall();
+    else if(run && event.key===trialKey+id) current();
+    else if(screen==='menu' && event.key===trialKey+'unlocked') home(true);
+  });
+  // Reloading a running clock must never give a fresh start.
+  const live=unlocked() && readRun(5);
+  if(live?.clockAt) { id=5;run=live;startLevel(); }
+  else home(true);
+})();
+</script>
+</body>
+</html>
